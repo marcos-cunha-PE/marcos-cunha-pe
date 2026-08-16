@@ -2,7 +2,7 @@
 
 **`estudante análise desenvolvimento de sistemas `**
 
-Me chamo Marcos cunha curasndo análise desenvolvimento de sistemas recife-pe tenho curso técnico em segurança do trabalho conclído em 2018 que tive início com informática cursos mysql,banco de dados e cyber segurança cisco ,IA para desenvolvedores estou em busca de oportunidade
+Me chamo Marcos cunha curasndo análise desenvolvimento de sistemas recife-pe tenho curso técnico em segurança do trabalho conclído em 2018 onde  tive início com informática  atualmente realizei os cursos mysql (banco de dados) e cyber segurança CISCO ,IA para desenvolvimento WEB -ALURA e  estou em busca de oportunidade
 
 
     </a> 
@@ -82,14 +82,7 @@ Me chamo Marcos cunha curasndo análise desenvolvimento de sistemas recife-pe te
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
 />
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
+
 <img 
     align="left" 
     alt="SASS" 
