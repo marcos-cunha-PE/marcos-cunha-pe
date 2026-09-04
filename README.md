@@ -2,7 +2,7 @@
 
 **`estudante análise desenvolvimento de sistemas `**
 
-Me chamo Marcos cunha cursando  ANÁLISE DESENVOLVIMENTO DE SISTEMAS  recife-pe tenho curso técnico em segurança do trabalho concluído em 2018 onde  tive início com informática ,tenho experiência com sistema WMS DE LOGÌSTICA E PLANILHAS DO EXCEL  atualmente realizei os cursos mysql (banco de dados),cyber segurança CISCO ,IA para desenvolvimento (WEB -ALURA) e  estou em busca de oportunidade para atuar "AUXILIAR DE TI" ou "DESENVOLVEDOR  JÚNIOR" 
+Me chamo Marcos cunha cursando  ANÁLISE DESENVOLVIMENTO DE SISTEMAS  recife-pe tenho curso técnico em segurança do trabalho concluído em 2018 onde  tive início com informática ,tenho experiência com sistema WMS DE LOGÌSTICA E PLANILHAS DO EXCEL  atualmente realizei os cursos mysql (banco de dados),cyber segurança CISCO ,IA para desenvolvimento (WEB -ALURA) e  estou em busca de oportunidade para atuar estágio em DESENVOLVIMENTO WEB ou analista de dados junior possuo habilidades com HTML,CSS,JAVASCRIPT,banco de dados MYSQL e POWERBI todos recentes e atualizados
 
 
     </a> 
