@@ -1,6 +1,7 @@
 ## Marcos cunha  👋
 
 **`estudante análise desenvolvimento de sistemas `**
+<img width="100" height="50" alt="foto CURRICULOS" src="https://github.com/user-attachments/assets/593c6447-39c5-4122-8d60-bae8892503ff" />
 
 Me chamo Marcos cunha cursando  ANÁLISE DESENVOLVIMENTO DE SISTEMAS  recife-pe tenho curso técnico em segurança do trabalho concluído em 2018 onde  tive início com informática ,tenho experiência com sistema WMS DE LOGÌSTICA E PLANILHAS DO EXCEL  atualmente realizei os cursos mysql (banco de dados),cyber segurança CISCO  possuo conhecimento com as linguagens  programação html,javascript,css ,mysql e  python estou em busca de oportunidade de analista de dados junior 
 
